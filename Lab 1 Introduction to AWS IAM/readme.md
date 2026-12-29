@@ -1,18 +1,21 @@
 # Lab 1: Introduction to AWS IAM
 
 This lab demonstrates how AWS Identity and Access Management (IAM) controls access to AWS services using users, groups, and permission policies. It follows a role-based scenario to verify the principle of least privilege across Amazon S3 and Amazon EC2.
-
+<br>
 ## Business Scenario
 
 A growing organization uses Amazon EC2 instances and Amazon S3 storage and needs to grant new staff only the permissions required for their job function.
+<br><br>
 
-<img width="900" height="500" alt="lab-scenario" src="https://github.com/user-attachments/assets/16e9f3f9-f8db-431a-9449-93abb6805fd1" />
+<img width="900" height="500" alt="lab-scenario" src="https://github.com/user-attachments/assets/16e9f3f9-f8db-431a-9449-93abb6805fd1" /><br><br>
 
 | IAM User | IAM Group | Attached Policy | Policy Type | Permissions |
 | --- | --- | --- | --- | --- |
 | `user-1` | `S3-Support` | `AmazonS3ReadOnlyAccess` | AWS Managed | Read-only access to Amazon S3 buckets and objects |
 | `user-2` | `EC2-Support` | `AmazonEC2ReadOnlyAccess` | AWS Managed | Read-only access to view EC2, ELB, CloudWatch, and Auto Scaling |
 | `user-3` | `EC2-Admin` | Inline policy | Inline | View (`Describe`), start, and stop Amazon EC2 instances |
+
+<br>
 
 ## Lab Objectives
 
